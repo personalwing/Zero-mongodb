@@ -1,0 +1,6 @@
+{
+    "vendor": "wiredtiger",
+    "github": "wiredtiger/wiredtiger",
+    "branch": "mongodb-master",
+    "commit": "2dfc4d6546f6e498c7be6933fc58d8770e7f0cbf"
+}
